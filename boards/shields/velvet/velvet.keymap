@@ -30,7 +30,7 @@
 
 &mmv_input_listener { input-processors = <&zip_xy_scaler 1 1>; };
 
-&msc_input_listener { input-processors = <&zip_scroll_scaler 2 1>; };
+&msc_input_listener { input-processors = <&zip_scroll_scaler 5 2>; };
 
 &msc {
     acceleration-exponent = <0>;      // 0

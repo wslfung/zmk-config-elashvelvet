@@ -36,7 +36,7 @@
         reg = <0>;
         spi-max-frequency = <2000000>;
         irq-gpios = <&gpio1 0 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>;
-        cpi = <1250>;
+        cpi = <1200>;
         evt-type = <INPUT_EV_REL>;
         x-input-code = <INPUT_REL_X>;
         y-input-code = <INPUT_REL_Y>;
@@ -71,7 +71,7 @@
             layers = <1>;
             input-processors =
                 <&zip_xy_to_scroll_mapper &scroll_runtime_input_processor
-                 &trackball_scroll_scaler 2 1 &zip_scroll_transform INPUT_TRANSFORM_Y_INVERT>;
+                 &trackball_scroll_scaler 5 2 &zip_scroll_transform INPUT_TRANSFORM_Y_INVERT>;
         };
     };
 };
