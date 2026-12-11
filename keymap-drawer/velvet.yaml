@@ -54,12 +54,12 @@ layers:
   - $$mdi:apple-keyboard-shift$$
   - Ctl+INS
   - Sft+INS
-  - {t: '$$mdi:keyboard-return$$', type: enter}
+  - $$mdi:backspace-reverse$$
   - nav
   - num
-  - nav
+  - '&mkp LCLK'
   - $$mdi:keyboard-space$$
-  - $$mdi:backspace-reverse$$
+  - nav
   - Ctl+PG UP
   - Ctl+PG DN
   nav:
@@ -119,9 +119,9 @@ layers:
   - {t: ▽, type: trans}
   - {type: held}
   - {t: ▽, type: trans}
+  - '&mkp RCLK'
+  - {t: '$$mdi:keyboard-return$$', type: enter}
   - {type: held alternate}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   num:
@@ -243,9 +243,9 @@ layers:
   - {type: none}
   - {type: held}
   - {type: held}
+  - {type: none}
+  - {type: none}
   - {type: held}
-  - {type: none}
-  - {type: none}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
 combos:
